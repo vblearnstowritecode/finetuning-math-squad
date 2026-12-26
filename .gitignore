@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+part1_run_output.txt
+part2_run_output.txt
+part3_run_output.txt
